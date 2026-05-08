@@ -1,0 +1,38 @@
+# Root .gitignore
+node_modules/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+build/
+dist/
+.next/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.Thumbs.db
+
+# Project specific
+/uploads/
+/build/
+/dist/
+.gradle/
+local.properties
+
+# Backups
+*.bak
+*.backup
+
+# Temporary
+tmp/
+temp/
+.tmp/
